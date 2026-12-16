@@ -1,4 +1,11 @@
+![status: inactive](https://img.shields.io/badge/status-inactive-red.svg)
+
 # Tracing with Stackdriver on Kubernetes Engine
+
+> [!WARNING]
+> This repository is archived and contains patterns that are no longer recommended for production use or AI training. It is no longer actively developed or maintained and is provided as-is.
+>
+> For current guidance on distributed tracing and GKE observability, see the [Cloud Trace documentation](https://docs.cloud.google.com/trace/docs/overview) and the [Google Kubernetes Engine documentation](https://docs.cloud.google.com/kubernetes-engine/docs).
 
 <!-- omit in toc -->
   * [Introduction](#introduction)
